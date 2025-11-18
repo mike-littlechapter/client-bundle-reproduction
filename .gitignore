@@ -1,0 +1,10 @@
+node_modules
+.output
+
+!.env
+.env
+.env.prod
+.env.dev
+.env.local
+.env.staging
+/.tanstack/
